@@ -1,0 +1,57 @@
+<svg width="1000" height="176" viewBox="0 0 1000 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project Revival personal systems engineering card">
+  <defs>
+    <linearGradient id="rvBg" x1="0" y1="0" x2="1000" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1320"/>
+      <stop offset="100%" stop-color="#121024"/>
+    </linearGradient>
+    <linearGradient id="rvTop" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="999" height="175" rx="16" fill="url(#rvBg)" stroke="#1E293B"/>
+  <rect x="24" y="0" width="952" height="2.5" rx="1.25" fill="url(#rvTop)"/>
+
+  <!-- Pill & Link -->
+  <rect x="24" y="20" width="332" height="22" rx="11" fill="#18132A" stroke="#A78BFA" stroke-opacity="0.45"/>
+  <text x="36" y="34.5" class="mono" font-size="9.5" font-weight="600" fill="#DDD6FE" letter-spacing="0.7">PERSONAL SYSTEMS PROJECT · SELINUX ENFORCING</text>
+  <text x="976" y="35" class="mono" font-size="11" fill="#C4B5FD" text-anchor="end">View Repo ↗</text>
+
+  <!-- Title & Description -->
+  <text x="24" y="70" class="sans" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Project Revival</text>
+  <text x="208" y="68" class="mono" font-size="11" font-weight="600" fill="#7DD3FC">· RevCore Desktop 1.1.0</text>
+  <text x="24" y="94" class="sans" font-size="12" fill="#94A3B8">Independent Android firmware-adaptation &amp; native Windows x64</text>
+  <text x="24" y="112" class="sans" font-size="12" fill="#94A3B8">build toolchain for OnePlus 11R (CPH2487) — local-only builds.</text>
+
+  <!-- Right 4 compact tiles -->
+  <g transform="translate(556 54)">
+    <rect x="0" y="0" width="100" height="54" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <text x="50" y="24" class="mono" font-size="12.5" font-weight="700" fill="#34D399" text-anchor="middle">Unrooted</text>
+    <text x="50" y="41" class="sans" font-size="8.8" fill="#64748B" text-anchor="middle">SELinux Enforcing</text>
+
+    <rect x="108" y="0" width="100" height="54" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <text x="158" y="24" class="mono" font-size="12.5" font-weight="700" fill="#38BDF8" text-anchor="middle">v1.1.0</text>
+    <text x="158" y="41" class="sans" font-size="8.8" fill="#64748B" text-anchor="middle">Win x64 · No WSL</text>
+
+    <rect x="216" y="0" width="100" height="54" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <text x="266" y="24" class="mono" font-size="12.5" font-weight="700" fill="#C4B5FD" text-anchor="middle">SHA-256</text>
+    <text x="266" y="41" class="sans" font-size="8.8" fill="#64748B" text-anchor="middle">5 Verified Releases</text>
+
+    <rect x="324" y="0" width="96" height="54" rx="9" fill="#0F172A" stroke="#1E293B"/>
+    <text x="372" y="24" class="mono" font-size="12.5" font-weight="700" fill="#FBBF24" text-anchor="middle">0 ROMs</text>
+    <text x="372" y="41" class="sans" font-size="8.8" fill="#64748B" text-anchor="middle">None Hosted</text>
+  </g>
+
+  <!-- Tech & Compliance Footer -->
+  <text x="24" y="142" class="mono" font-size="10.5" fill="#94A3B8">
+    PySide6 / QML  ·  Python Engine  ·  ADB / Fastboot  ·  GitHub Pages  ·  Release Provenance
+  </text>
+  <text x="24" y="159" class="mono" font-size="9.5" fill="#64748B">
+    Docs: LICENSE_AND_PROVENANCE · SECURITY · RECOVERY · KNOWN_ISSUES  ·  Independent personal project (unaffiliated with OnePlus / OPPO / Google)
+  </text>
+</svg>

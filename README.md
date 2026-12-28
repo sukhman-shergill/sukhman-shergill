@@ -41,6 +41,20 @@
   </a>
 </div>
 
+<div align="center">
+  <a href="https://github.com/ProjectRevivalOS/Revival-11R">
+    <img src="./assets/project-revival.svg" alt="Project Revival — Independent Systems Project and RevCore Desktop 1.1.0" width="99%" />
+  </a>
+  <br />
+  <sub>
+    Project Revival links:
+    <a href="https://projectrevivalos.github.io/Revival-11R/">Website</a> ·
+    <a href="https://github.com/ProjectRevivalOS/Revival-11R/releases/tag/revcore-desktop-v1.1.0">RevCore Desktop v1.1.0</a> ·
+    <a href="https://github.com/ProjectRevivalOS/Revival-11R/blob/main/LICENSE_AND_PROVENANCE.md">License &amp; Provenance</a>
+    — Independent personal research; no proprietary firmware hosted.
+  </sub>
+</div>
+
 <br />
 
 ### Systems & Foundations
