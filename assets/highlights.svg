@@ -1,0 +1,36 @@
+<svg width="1000" height="118" viewBox="0 0 1000 118" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Verified career highlights">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Filed Patent -->
+  <rect x="0.5" y="0.5" width="237" height="117" rx="14" fill="#0C1320" stroke="#1E293B"/>
+  <rect x="18" y="0" width="54" height="2.5" rx="1.25" fill="#F59E0B"/>
+  <text x="20" y="34" class="mono" font-size="10.5" font-weight="600" fill="#FBBF24" letter-spacing="1.1">FILED PATENT</text>
+  <text x="20" y="69" class="sans" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Co-Inventor</text>
+  <text x="20" y="94" class="sans" font-size="12" fill="#94A3B8">AI + Blockchain Traceability</text>
+
+  <!-- Card 2: C-DAC Mohali -->
+  <rect x="254.5" y="0.5" width="237" height="117" rx="14" fill="#0C1320" stroke="#1E293B"/>
+  <rect x="272" y="0" width="54" height="2.5" rx="1.25" fill="#10B981"/>
+  <text x="274" y="34" class="mono" font-size="10.5" font-weight="600" fill="#34D399" letter-spacing="1.1">C-DAC MOHALI</text>
+  <text x="274" y="69" class="sans" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">6 Wks · 90 hrs</text>
+  <text x="274" y="94" class="sans" font-size="12" fill="#94A3B8">AI &amp; Cybersecurity Trainee</text>
+
+  <!-- Card 3: SIH 2026 -->
+  <rect x="508.5" y="0.5" width="237" height="117" rx="14" fill="#0C1320" stroke="#1E293B"/>
+  <rect x="526" y="0" width="54" height="2.5" rx="1.25" fill="#38BDF8"/>
+  <text x="528" y="34" class="mono" font-size="10.5" font-weight="600" fill="#7DD3FC" letter-spacing="1.1">SIH 2026 · R2</text>
+  <text x="528" y="69" class="sans" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">2nd Runner-Up</text>
+  <text x="528" y="94" class="sans" font-size="12" fill="#94A3B8">500+ Teams · Cybersecurity</text>
+
+  <!-- Card 4: Academics -->
+  <rect x="762.5" y="0.5" width="237" height="117" rx="14" fill="#0C1320" stroke="#1E293B"/>
+  <rect x="780" y="0" width="54" height="2.5" rx="1.25" fill="#A78BFA"/>
+  <text x="782" y="34" class="mono" font-size="10.5" font-weight="600" fill="#C4B5FD" letter-spacing="1.1">CGC LANDRAN</text>
+  <text x="782" y="69" class="sans" font-size="25" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">8.06 CGPA</text>
+  <text x="782" y="94" class="sans" font-size="12" fill="#94A3B8">B.Tech CSE · Batch 2028</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg width="490" height="236" viewBox="0 0 490 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Shodenza filed patent project card">
+  <defs>
+    <linearGradient id="shBg" x1="0" y1="0" x2="490" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1320"/>
+      <stop offset="100%" stop-color="#19160E"/>
+    </linearGradient>
+    <linearGradient id="shTop" x1="0" y1="0" x2="490" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="489" height="235" rx="16" fill="url(#shBg)" stroke="#1E293B"/>
+  <rect x="24" y="0" width="442" height="2.5" rx="1.25" fill="url(#shTop)"/>
+
+  <!-- Pill -->
+  <rect x="24" y="22" width="202" height="22" rx="11" fill="#2A1F0B" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <text x="36" y="36.5" class="mono" font-size="9.5" font-weight="600" fill="#FCD34D" letter-spacing="0.8">FILED PATENT · 4 INVENTORS</text>
+  <text x="466" y="37" class="mono" font-size="10.5" fill="#94A3B8" text-anchor="end">Team of 4</text>
+
+  <!-- Title & Desc -->
+  <text x="24" y="72" class="sans" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Shodenza</text>
+  <text x="24" y="95" class="sans" font-size="12.5" fill="#94A3B8">6-Layer Multi-Modal Authentication &amp; Blockchain Traceability</text>
+  <text x="24" y="112" class="sans" font-size="12.5" fill="#94A3B8">for Ayurvedic Herbs — DNA, PUF-IoT, NIR, Isotopes &amp; Smart Contracts.</text>
+
+  <!-- 6-layer pipeline boxes -->
+  <g transform="translate(24 130)">
+    <rect x="0" y="0" width="68" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="34" y="19" class="mono" font-size="10" font-weight="700" fill="#C4B5FD" text-anchor="middle">01 DNA</text>
+    <text x="34" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">ITS2 / rbcL</text>
+
+    <rect x="75" y="0" width="68" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="109" y="19" class="mono" font-size="10" font-weight="700" fill="#FBBF24" text-anchor="middle">02 PUF</text>
+    <text x="109" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">Ed25519 IoT</text>
+
+    <rect x="150" y="0" width="68" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="184" y="19" class="mono" font-size="10" font-weight="700" fill="#FB923C" text-anchor="middle">03 GEO</text>
+    <text x="184" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">Anti-Tamper</text>
+
+    <rect x="225" y="0" width="68" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="259" y="19" class="mono" font-size="10" font-weight="700" fill="#38BDF8" text-anchor="middle">04 NIR</text>
+    <text x="259" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">+ Isotopes</text>
+
+    <rect x="300" y="0" width="68" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="334" y="19" class="mono" font-size="10" font-weight="700" fill="#34D399" text-anchor="middle">05 API</text>
+    <text x="334" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">Auto-Quar.</text>
+
+    <rect x="375" y="0" width="67" height="44" rx="8" fill="#0F172A" stroke="#1E293B"/>
+    <text x="408.5" y="19" class="mono" font-size="10" font-weight="700" fill="#67E8F9" text-anchor="middle">06 QR</text>
+    <text x="408.5" y="34" class="sans" font-size="8.5" fill="#64748B" text-anchor="middle">Verify UI</text>
+  </g>
+
+  <!-- Tech chips -->
+  <text x="24" y="205" class="mono" font-size="10.5" fill="#94A3B8">
+    Next.js 16  ·  React 19  ·  TypeScript  ·  Solidity 0.8.28  ·  Drizzle  ·  Recharts
+  </text>
+  <text x="24" y="220" class="mono" font-size="9.5" fill="#64748B">
+    API Bounds: Pb≤10 · As≤3 · Cd≤0.3 · Hg≤1 ppm  ·  CEC-CGC Landran
+  </text>
+</svg>
