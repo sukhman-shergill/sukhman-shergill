@@ -20,7 +20,7 @@
   <!-- Pill -->
   <rect x="24" y="22" width="202" height="22" rx="11" fill="#2A1F0B" stroke="#F59E0B" stroke-opacity="0.45"/>
   <text x="36" y="36.5" class="mono" font-size="9.5" font-weight="600" fill="#FCD34D" letter-spacing="0.8">FILED PATENT · 4 INVENTORS</text>
-  <text x="466" y="37" class="mono" font-size="10.5" fill="#94A3B8" text-anchor="end">Team of 4</text>
+  <text x="466" y="37" class="mono" font-size="11" fill="#FBBF24" text-anchor="end">View Repo ↗</text>
 
   <!-- Title & Desc -->
   <text x="24" y="72" class="sans" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Shodenza</text>

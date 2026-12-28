@@ -17,7 +17,9 @@
     <img src="https://img.shields.io/badge/FLAGSHIP-NEUROSHIELD_NIDS-0B2A24?style=flat-square&logo=github&logoColor=6EE7B7" alt="NeuroShield NIDS" />
   </a>
   &nbsp;
-  <img src="https://img.shields.io/badge/PATENT-FILED_CO--INVENTOR-2A1F0B?style=flat-square&logoColor=FCD34D" alt="Filed Patent Co-Inventor" />
+  <a href="https://github.com/sukhman-shergill/Shodenza">
+    <img src="https://img.shields.io/badge/PATENT-FILED_CO--INVENTOR-2A1F0B?style=flat-square&logoColor=FCD34D" alt="Filed Patent Co-Inventor — Shodenza" />
+  </a>
 </div>
 
 <br />
@@ -34,7 +36,9 @@
   <a href="https://github.com/sukhman-shergill/NeuroShield">
     <img src="./assets/project-neuroshield.svg" alt="NeuroShield NIDS" width="49%" />
   </a>
-  <img src="./assets/project-shodenza.svg" alt="Shodenza — 6-Layer Filed Patent Prototype" width="49%" />
+  <a href="https://github.com/sukhman-shergill/Shodenza">
+    <img src="./assets/project-shodenza.svg" alt="Shodenza — 6-Layer Filed Patent Prototype" width="49%" />
+  </a>
 </div>
 
 <br />
